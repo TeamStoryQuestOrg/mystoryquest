@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c3oca5vigedn3"
+path="res://.godot/imported/mylittledragon_checkpoint.dialogue-baee65c7ed1654bbfcb4bfceaa0aa017.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mylittledragon/1_stealth/stealth_components/mylittledragon_checkpoint.dialogue"
+dest_files=["res://.godot/imported/mylittledragon_checkpoint.dialogue-baee65c7ed1654bbfcb4bfceaa0aa017.tres"]
+
+[params]
+
+defaults=true

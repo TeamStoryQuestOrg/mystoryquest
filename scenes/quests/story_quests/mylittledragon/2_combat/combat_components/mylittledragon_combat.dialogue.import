@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c5tr8p27nlbov"
+path="res://.godot/imported/mylittledragon_combat.dialogue-32bf58c5614b21f043e12b89d8d6c4af.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mylittledragon/2_combat/combat_components/mylittledragon_combat.dialogue"
+dest_files=["res://.godot/imported/mylittledragon_combat.dialogue-32bf58c5614b21f043e12b89d8d6c4af.tres"]
+
+[params]
+
+defaults=true

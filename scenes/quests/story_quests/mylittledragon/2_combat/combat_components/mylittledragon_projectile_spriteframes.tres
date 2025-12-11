@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://dknqg2nbtdhy0"]
+
+[ext_resource type="Texture2D" uid="uid://dfu6hs46orvqj" path="res://scenes/quests/story_quests/mylittledragon/2_combat/combat_components/mylittledragon_projectile.png" id="1_0m8l1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ony"]
+atlas = ExtResource("1_0m8l1")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6ony")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

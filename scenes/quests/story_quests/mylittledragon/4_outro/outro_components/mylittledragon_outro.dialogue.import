@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://j7ffhdwdkees"
+path="res://.godot/imported/mylittledragon_outro.dialogue-88a74112bee1ca665b7a2615565d7302.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mylittledragon/4_outro/outro_components/mylittledragon_outro.dialogue"
+dest_files=["res://.godot/imported/mylittledragon_outro.dialogue-88a74112bee1ca665b7a2615565d7302.tres"]
+
+[params]
+
+defaults=true

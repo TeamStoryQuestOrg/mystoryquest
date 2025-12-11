@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cyd4vdwh6o4qo"
+path="res://.godot/imported/mylittledragon_intro.dialogue-068aaaf4a7ad7777129ef5780c517f72.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mylittledragon/0_intro/intro_components/mylittledragon_intro.dialogue"
+dest_files=["res://.godot/imported/mylittledragon_intro.dialogue-068aaaf4a7ad7777129ef5780c517f72.tres"]
+
+[params]
+
+defaults=true
