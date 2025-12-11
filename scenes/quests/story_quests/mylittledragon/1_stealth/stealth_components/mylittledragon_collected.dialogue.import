@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://brce51sl4guip"
+path="res://.godot/imported/mylittledragon_collected.dialogue-849a60552de5f133ef617c5548876139.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mylittledragon/1_stealth/stealth_components/mylittledragon_collected.dialogue"
+dest_files=["res://.godot/imported/mylittledragon_collected.dialogue-849a60552de5f133ef617c5548876139.tres"]
+
+[params]
+
+defaults=true
