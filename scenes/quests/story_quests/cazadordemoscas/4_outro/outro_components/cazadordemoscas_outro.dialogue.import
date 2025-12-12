@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c0n4jnuro7hw8"
+path="res://.godot/imported/cazadordemoscas_outro.dialogue-a87e9de620a2279ec20961463ead781f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/4_outro/outro_components/cazadordemoscas_outro.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_outro.dialogue-a87e9de620a2279ec20961463ead781f.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bumxspbonc0f8"
+path="res://.godot/imported/cazadordemoscas_collected.dialogue-be719b4e1fd61b4062cd352ddbb02673.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/1_stealth/stealth_components/cazadordemoscas_collected.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_collected.dialogue-be719b4e1fd61b4062cd352ddbb02673.tres"]
+
+[params]
+
+defaults=true

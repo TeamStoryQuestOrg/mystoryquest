@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c2iwffsiqnnd"
+path="res://.godot/imported/cazadordemoscas_sequence_puzzle.dialogue-ea63dd584ab9a67452c5541fbd1a9851.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/3_sequence_puzzle/cazadordemoscas_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_sequence_puzzle.dialogue-ea63dd584ab9a67452c5541fbd1a9851.tres"]
+
+[params]
+
+defaults=true
