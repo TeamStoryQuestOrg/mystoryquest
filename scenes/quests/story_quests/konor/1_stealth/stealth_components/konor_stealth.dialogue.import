@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c8cioa54y25mo"
+path="res://.godot/imported/konor_stealth.dialogue-1aa621595cc7f5b759dcb26413ae863e.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/1_stealth/stealth_components/konor_stealth.dialogue"
+dest_files=["res://.godot/imported/konor_stealth.dialogue-1aa621595cc7f5b759dcb26413ae863e.tres"]
+
+[params]
+
+defaults=true
