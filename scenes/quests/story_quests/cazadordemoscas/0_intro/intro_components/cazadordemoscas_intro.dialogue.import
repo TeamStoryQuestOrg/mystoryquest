@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b0kqbdnxmfrxc"
+path="res://.godot/imported/cazadordemoscas_intro.dialogue-7ed2d22eb9b91b2e91f6f75e8d828d15.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/0_intro/intro_components/cazadordemoscas_intro.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_intro.dialogue-7ed2d22eb9b91b2e91f6f75e8d828d15.tres"]
+
+[params]
+
+defaults=true

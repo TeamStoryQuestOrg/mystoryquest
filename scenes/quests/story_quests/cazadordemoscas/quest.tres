@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://pckjljnj5fjt"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_kmqe4"]
+
+[resource]
+script = ExtResource("1_kmqe4")
+title = "Cazadordemoscas"
+description = "Empieza una casa de moscas "
+first_scene = "uid://s7gd5shc5tee"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

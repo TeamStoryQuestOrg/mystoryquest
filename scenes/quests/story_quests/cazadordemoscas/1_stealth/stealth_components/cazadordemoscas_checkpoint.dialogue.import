@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b3xrdhfsw2r5e"
+path="res://.godot/imported/cazadordemoscas_checkpoint.dialogue-3699e0ca228dfb333fa1f422a7018382.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/1_stealth/stealth_components/cazadordemoscas_checkpoint.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_checkpoint.dialogue-3699e0ca228dfb333fa1f422a7018382.tres"]
+
+[params]
+
+defaults=true

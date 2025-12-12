@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cat3j2r1occjx"
+path="res://.godot/imported/cazadordemoscas_combat.dialogue-1f1bdb95e47965cac30ecef9b7b1c48c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/cazadordemoscas/2_combat/combat_components/cazadordemoscas_combat.dialogue"
+dest_files=["res://.godot/imported/cazadordemoscas_combat.dialogue-1f1bdb95e47965cac30ecef9b7b1c48c.tres"]
+
+[params]
+
+defaults=true
