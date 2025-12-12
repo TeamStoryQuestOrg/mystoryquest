@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cslun26riqubn"
+path="res://.godot/imported/astro_fiesta_combat.dialogue-47fbf993b7ba0a388a8edf93b0c20f93.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/2_combat/combat_components/astro_fiesta_combat.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_combat.dialogue-47fbf993b7ba0a388a8edf93b0c20f93.tres"]
+
+[params]
+
+defaults=true

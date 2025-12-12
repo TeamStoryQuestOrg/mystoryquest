@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b2tasbt3e8l21"
+path="res://.godot/imported/astro_fiesta_stealth.dialogue-3f3f25e3de07fe8a1af24fb1deef5d95.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/1_stealth/stealth_components/astro_fiesta_stealth.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_stealth.dialogue-3f3f25e3de07fe8a1af24fb1deef5d95.tres"]
+
+[params]
+
+defaults=true

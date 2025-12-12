@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bs181pxrdwxpn"
+path="res://.godot/imported/astro_fiesta_sequence_puzzle.dialogue-46bfbcf0773d3603fa408d6d2bb0c4c9.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/3_sequence_puzzle/astro_fiesta_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_sequence_puzzle.dialogue-46bfbcf0773d3603fa408d6d2bb0c4c9.tres"]
+
+[params]
+
+defaults=true
