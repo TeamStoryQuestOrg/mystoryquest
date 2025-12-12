@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://deb4lgnc031ef"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_e5sad"]
+
+[resource]
+script = ExtResource("1_e5sad")
+title = "entre las nubes"
+description = "el aventurero se encuentra en un nivel de cielo de lana, pero con nuevos retos a su disposicion"
+first_scene = "uid://dk6gp40ga1fj6"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

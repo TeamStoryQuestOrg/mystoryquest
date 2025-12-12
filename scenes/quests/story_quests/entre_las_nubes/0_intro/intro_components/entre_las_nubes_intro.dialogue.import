@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dtwbh53iuk8y3"
+path="res://.godot/imported/entre_las_nubes_intro.dialogue-1a291753ce118bdef6f0025eb51daeb4.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/0_intro/intro_components/entre_las_nubes_intro.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_intro.dialogue-1a291753ce118bdef6f0025eb51daeb4.tres"]
+
+[params]
+
+defaults=true
