@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://chip2ng5o8i37"
+path="res://.godot/imported/la_aventura_imaginar_outro.dialogue-dedb19404ddc3c293b9fcbdcd4072436.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/la_aventura_imaginar/4_outro/outro_components/la_aventura_imaginar_outro.dialogue"
+dest_files=["res://.godot/imported/la_aventura_imaginar_outro.dialogue-dedb19404ddc3c293b9fcbdcd4072436.tres"]
+
+[params]
+
+defaults=true

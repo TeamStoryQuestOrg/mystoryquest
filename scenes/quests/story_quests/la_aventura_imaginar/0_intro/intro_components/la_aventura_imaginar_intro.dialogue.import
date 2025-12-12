@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://7mbq1yw627uo"
+path="res://.godot/imported/la_aventura_imaginar_intro.dialogue-4c6f52d0f651ff702def83a9e0661d05.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/la_aventura_imaginar/0_intro/intro_components/la_aventura_imaginar_intro.dialogue"
+dest_files=["res://.godot/imported/la_aventura_imaginar_intro.dialogue-4c6f52d0f651ff702def83a9e0661d05.tres"]
+
+[params]
+
+defaults=true

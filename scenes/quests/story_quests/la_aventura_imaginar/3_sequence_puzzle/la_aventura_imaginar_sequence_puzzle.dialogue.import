@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ccnqfg3tf71xj"
+path="res://.godot/imported/la_aventura_imaginar_sequence_puzzle.dialogue-51d806a5ec9b1c828a7c7adb82659810.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/la_aventura_imaginar/3_sequence_puzzle/la_aventura_imaginar_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/la_aventura_imaginar_sequence_puzzle.dialogue-51d806a5ec9b1c828a7c7adb82659810.tres"]
+
+[params]
+
+defaults=true

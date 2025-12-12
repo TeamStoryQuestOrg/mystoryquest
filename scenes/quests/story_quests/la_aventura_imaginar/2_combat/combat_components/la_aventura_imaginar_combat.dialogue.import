@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b1r1fisqnfpgg"
+path="res://.godot/imported/la_aventura_imaginar_combat.dialogue-0a7e1e47e3f534f4577fd4acbf03b0f1.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/la_aventura_imaginar/2_combat/combat_components/la_aventura_imaginar_combat.dialogue"
+dest_files=["res://.godot/imported/la_aventura_imaginar_combat.dialogue-0a7e1e47e3f534f4577fd4acbf03b0f1.tres"]
+
+[params]
+
+defaults=true
