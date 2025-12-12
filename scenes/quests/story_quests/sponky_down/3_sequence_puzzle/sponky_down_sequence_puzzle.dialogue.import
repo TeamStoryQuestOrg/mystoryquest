@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://biefd40hifi6n"
+path="res://.godot/imported/sponky_down_sequence_puzzle.dialogue-024a682511dcfc604da9b6b36631f78c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sponky_down/3_sequence_puzzle/sponky_down_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/sponky_down_sequence_puzzle.dialogue-024a682511dcfc604da9b6b36631f78c.tres"]
+
+[params]
+
+defaults=true

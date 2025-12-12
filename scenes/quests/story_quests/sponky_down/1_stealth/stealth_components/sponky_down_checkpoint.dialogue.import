@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://g1u43ovj8sgl"
+path="res://.godot/imported/sponky_down_checkpoint.dialogue-dd49ff563b6ea773323cb8e8f2b11857.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sponky_down/1_stealth/stealth_components/sponky_down_checkpoint.dialogue"
+dest_files=["res://.godot/imported/sponky_down_checkpoint.dialogue-dd49ff563b6ea773323cb8e8f2b11857.tres"]
+
+[params]
+
+defaults=true

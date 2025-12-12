@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://f5hpm80x6687"
+path="res://.godot/imported/sponky_down_intro.dialogue-1deac2cdd9a5c759c9cbbc8659f082ae.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sponky_down/0_intro/intro_components/sponky_down_intro.dialogue"
+dest_files=["res://.godot/imported/sponky_down_intro.dialogue-1deac2cdd9a5c759c9cbbc8659f082ae.tres"]
+
+[params]
+
+defaults=true
