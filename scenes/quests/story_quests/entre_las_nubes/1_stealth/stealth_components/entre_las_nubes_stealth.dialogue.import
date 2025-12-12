@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dl214qdgd1nyj"
+path="res://.godot/imported/entre_las_nubes_stealth.dialogue-946ed95023a9d1f8ae81720a13cffece.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/1_stealth/stealth_components/entre_las_nubes_stealth.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_stealth.dialogue-946ed95023a9d1f8ae81720a13cffece.tres"]
+
+[params]
+
+defaults=true

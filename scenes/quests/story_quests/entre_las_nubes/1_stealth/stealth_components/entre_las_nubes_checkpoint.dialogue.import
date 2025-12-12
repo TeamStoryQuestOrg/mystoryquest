@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c1trnja1tqnvl"
+path="res://.godot/imported/entre_las_nubes_checkpoint.dialogue-cb27c53d199480756880e058440d45cd.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/1_stealth/stealth_components/entre_las_nubes_checkpoint.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_checkpoint.dialogue-cb27c53d199480756880e058440d45cd.tres"]
+
+[params]
+
+defaults=true

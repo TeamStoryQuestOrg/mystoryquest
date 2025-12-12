@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bdqv7laxkw40r"
+path="res://.godot/imported/entre_las_nubes_outro.dialogue-b65e48f8b0fcf808e2a7877807d8aa76.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/4_outro/outro_components/entre_las_nubes_outro.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_outro.dialogue-b65e48f8b0fcf808e2a7877807d8aa76.tres"]
+
+[params]
+
+defaults=true

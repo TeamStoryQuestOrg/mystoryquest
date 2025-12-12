@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dbbqjg5mb2iqc"
+path="res://.godot/imported/entre_las_nubes_combat.dialogue-c57ebc496354ea301d63bb2aa7d7c1f5.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/2_combat/combat_components/entre_las_nubes_combat.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_combat.dialogue-c57ebc496354ea301d63bb2aa7d7c1f5.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cf7dt68560xa3"
+path="res://.godot/imported/entre_las_nubes_sequence_puzzle.dialogue-97139c725e1b67c1e177f268d3420672.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/entre_las_nubes/3_sequence_puzzle/entre_las_nubes_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/entre_las_nubes_sequence_puzzle.dialogue-97139c725e1b67c1e177f268d3420672.tres"]
+
+[params]
+
+defaults=true
