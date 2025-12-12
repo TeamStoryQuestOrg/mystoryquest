@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://l4gyfkpgi1a4"
+path="res://.godot/imported/storyofemi_combat.dialogue-6fc2625f4a5d62ed4c8a2d7a1e033a1c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/storyofemi/2_combat/combat_components/storyofemi_combat.dialogue"
+dest_files=["res://.godot/imported/storyofemi_combat.dialogue-6fc2625f4a5d62ed4c8a2d7a1e033a1c.tres"]
+
+[params]
+
+defaults=true
