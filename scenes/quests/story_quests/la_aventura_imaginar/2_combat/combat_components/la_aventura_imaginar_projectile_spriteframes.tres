@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://bxgxvjnkhxl5d"]
+
+[ext_resource type="Texture2D" uid="uid://cuw3nf1itca2n" path="res://scenes/quests/story_quests/la_aventura_imaginar/2_combat/combat_components/la_aventura_imaginar_projectile.png" id="1_ylbrs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ony"]
+atlas = ExtResource("1_ylbrs")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6ony")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

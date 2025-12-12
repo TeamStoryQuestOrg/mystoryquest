@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dgup8hpvmpnyo"
+path="res://.godot/imported/la_aventura_imaginar_collected.dialogue-a8ed7a86f7748a2c91a5b07a07be93b3.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/la_aventura_imaginar/1_stealth/stealth_components/la_aventura_imaginar_collected.dialogue"
+dest_files=["res://.godot/imported/la_aventura_imaginar_collected.dialogue-a8ed7a86f7748a2c91a5b07a07be93b3.tres"]
+
+[params]
+
+defaults=true
