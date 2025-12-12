@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://hqts6urnu086"
+path="res://.godot/imported/mystory_sequence_puzzle.dialogue-bb5ae828367d675d522291b937dfec0f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/3_sequence_puzzle/mystory_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/mystory_sequence_puzzle.dialogue-bb5ae828367d675d522291b937dfec0f.tres"]
+
+[params]
+
+defaults=true
