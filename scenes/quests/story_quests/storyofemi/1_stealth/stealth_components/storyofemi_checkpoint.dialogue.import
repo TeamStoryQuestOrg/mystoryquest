@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cdby2vhh4mejt"
+path="res://.godot/imported/storyofemi_checkpoint.dialogue-aa59f34cf8768696a3540dd313c5447d.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/storyofemi/1_stealth/stealth_components/storyofemi_checkpoint.dialogue"
+dest_files=["res://.godot/imported/storyofemi_checkpoint.dialogue-aa59f34cf8768696a3540dd313c5447d.tres"]
+
+[params]
+
+defaults=true

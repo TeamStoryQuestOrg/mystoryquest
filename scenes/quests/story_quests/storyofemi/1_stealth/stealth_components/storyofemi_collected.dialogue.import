@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ds6w0w7sdptbe"
+path="res://.godot/imported/storyofemi_collected.dialogue-cbcc50f75dc60ce8e0480b8888d50e2b.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/storyofemi/1_stealth/stealth_components/storyofemi_collected.dialogue"
+dest_files=["res://.godot/imported/storyofemi_collected.dialogue-cbcc50f75dc60ce8e0480b8888d50e2b.tres"]
+
+[params]
+
+defaults=true

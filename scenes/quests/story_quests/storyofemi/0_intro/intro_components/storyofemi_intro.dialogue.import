@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bdfldcn8jtevk"
+path="res://.godot/imported/storyofemi_intro.dialogue-21652f1073fa0e7f6abf7f77d7a0437f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/storyofemi/0_intro/intro_components/storyofemi_intro.dialogue"
+dest_files=["res://.godot/imported/storyofemi_intro.dialogue-21652f1073fa0e7f6abf7f77d7a0437f.tres"]
+
+[params]
+
+defaults=true

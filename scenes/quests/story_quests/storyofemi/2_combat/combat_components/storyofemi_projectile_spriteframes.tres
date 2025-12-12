@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://jindeqfdk4tb"]
+
+[ext_resource type="Texture2D" uid="uid://b12fu08t7q4jo" path="res://scenes/quests/story_quests/storyofemi/2_combat/combat_components/storyofemi_projectile.png" id="1_hgfyk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ony"]
+atlas = ExtResource("1_hgfyk")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6ony")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

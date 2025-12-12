@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://coupj255bgrhi"
+path="res://.godot/imported/storyofemi_outro.dialogue-62965ed97c1a2f3c9eb11e836814e5c7.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/storyofemi/4_outro/outro_components/storyofemi_outro.dialogue"
+dest_files=["res://.godot/imported/storyofemi_outro.dialogue-62965ed97c1a2f3c9eb11e836814e5c7.tres"]
+
+[params]
+
+defaults=true
