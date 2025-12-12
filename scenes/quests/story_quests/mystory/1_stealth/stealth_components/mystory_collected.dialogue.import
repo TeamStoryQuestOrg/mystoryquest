@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bbri4d6nr0nis"
+path="res://.godot/imported/mystory_collected.dialogue-c48804dc77f97f39794f52c362ab30a2.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/1_stealth/stealth_components/mystory_collected.dialogue"
+dest_files=["res://.godot/imported/mystory_collected.dialogue-c48804dc77f97f39794f52c362ab30a2.tres"]
+
+[params]
+
+defaults=true

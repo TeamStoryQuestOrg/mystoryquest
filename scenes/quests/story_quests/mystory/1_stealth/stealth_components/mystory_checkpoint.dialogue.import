@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bqpsgibemgsrq"
+path="res://.godot/imported/mystory_checkpoint.dialogue-fa37eb11bbd8beba708050e436d9564c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/1_stealth/stealth_components/mystory_checkpoint.dialogue"
+dest_files=["res://.godot/imported/mystory_checkpoint.dialogue-fa37eb11bbd8beba708050e436d9564c.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ibruyqus5w32"
+path="res://.godot/imported/mystory_intro.dialogue-d40d54f284e621ce6f71f38f8b1e17cd.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/0_intro/intro_components/mystory_intro.dialogue"
+dest_files=["res://.godot/imported/mystory_intro.dialogue-d40d54f284e621ce6f71f38f8b1e17cd.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b7mox1nn4t6eg"
+path="res://.godot/imported/mystory_combat.dialogue-658d5a00fc23f96468dfed71273cc820.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/2_combat/combat_components/mystory_combat.dialogue"
+dest_files=["res://.godot/imported/mystory_combat.dialogue-658d5a00fc23f96468dfed71273cc820.tres"]
+
+[params]
+
+defaults=true

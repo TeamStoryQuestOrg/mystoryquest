@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://upq1qkdk11ra"
+path="res://.godot/imported/mystory_outro.dialogue-7ed7d679997652222c0fa2df0490cac3.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystory/4_outro/outro_components/mystory_outro.dialogue"
+dest_files=["res://.godot/imported/mystory_outro.dialogue-7ed7d679997652222c0fa2df0490cac3.tres"]
+
+[params]
+
+defaults=true
