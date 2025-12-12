@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6peqhj4hqob3"
+path="res://.godot/imported/konor_sequence_puzzle.dialogue-ee444314cf5aead96046a243f2a2f29e.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/3_sequence_puzzle/konor_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/konor_sequence_puzzle.dialogue-ee444314cf5aead96046a243f2a2f29e.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bcqfq8ec0330j"
+path="res://.godot/imported/konor_checkpoint.dialogue-58b49a457ad74d1c777d93b046ad4540.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/1_stealth/stealth_components/konor_checkpoint.dialogue"
+dest_files=["res://.godot/imported/konor_checkpoint.dialogue-58b49a457ad74d1c777d93b046ad4540.tres"]
+
+[params]
+
+defaults=true

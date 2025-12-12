@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bmiuh1g8elaxr"
+path="res://.godot/imported/konor_combat.dialogue-92a795f401174da3560035d1f1a77ae5.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/2_combat/combat_components/konor_combat.dialogue"
+dest_files=["res://.godot/imported/konor_combat.dialogue-92a795f401174da3560035d1f1a77ae5.tres"]
+
+[params]
+
+defaults=true

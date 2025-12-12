@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dwmgukegk5xrs"
+path="res://.godot/imported/konor_intro.dialogue-bb12f8571f7c27349933f72c3c663e40.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/0_intro/intro_components/konor_intro.dialogue"
+dest_files=["res://.godot/imported/konor_intro.dialogue-bb12f8571f7c27349933f72c3c663e40.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cc2ay062dga0v"
+path="res://.godot/imported/konor_outro.dialogue-52de8efc257a17f8d768a7eb906ba392.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/konor/4_outro/outro_components/konor_outro.dialogue"
+dest_files=["res://.godot/imported/konor_outro.dialogue-52de8efc257a17f8d768a7eb906ba392.tres"]
+
+[params]
+
+defaults=true
