@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c3i7v0f1g0j7n"
+path="res://.godot/imported/mystorylove_sequence_puzzle.dialogue-34941b4bab4128d8237ac811f58822b2.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/3_sequence_puzzle/mystorylove_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/mystorylove_sequence_puzzle.dialogue-34941b4bab4128d8237ac811f58822b2.tres"]
+
+[params]
+
+defaults=true

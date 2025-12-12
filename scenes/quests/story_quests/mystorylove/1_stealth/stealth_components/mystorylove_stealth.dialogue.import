@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://duinjmmqj1qjs"
+path="res://.godot/imported/mystorylove_stealth.dialogue-94d302644c7a939a5cb4e2bc544123b5.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/1_stealth/stealth_components/mystorylove_stealth.dialogue"
+dest_files=["res://.godot/imported/mystorylove_stealth.dialogue-94d302644c7a939a5cb4e2bc544123b5.tres"]
+
+[params]
+
+defaults=true

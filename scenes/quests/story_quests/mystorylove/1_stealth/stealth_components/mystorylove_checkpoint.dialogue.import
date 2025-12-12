@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cokbpasofunup"
+path="res://.godot/imported/mystorylove_checkpoint.dialogue-971d0f2aa5c7e5d5624b120f8328d3ba.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/1_stealth/stealth_components/mystorylove_checkpoint.dialogue"
+dest_files=["res://.godot/imported/mystorylove_checkpoint.dialogue-971d0f2aa5c7e5d5624b120f8328d3ba.tres"]
+
+[params]
+
+defaults=true

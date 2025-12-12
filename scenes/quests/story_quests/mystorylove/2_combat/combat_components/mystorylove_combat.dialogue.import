@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://3y8ae47xosq0"
+path="res://.godot/imported/mystorylove_combat.dialogue-a8a40762a19e1d4c5a145551d68b8a63.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/2_combat/combat_components/mystorylove_combat.dialogue"
+dest_files=["res://.godot/imported/mystorylove_combat.dialogue-a8a40762a19e1d4c5a145551d68b8a63.tres"]
+
+[params]
+
+defaults=true

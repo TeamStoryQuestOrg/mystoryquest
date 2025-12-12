@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://j8ewxq5v6lx"
+path="res://.godot/imported/mystorylove_outro.dialogue-a9653183a93881f8af569afbe95ebca7.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/4_outro/outro_components/mystorylove_outro.dialogue"
+dest_files=["res://.godot/imported/mystorylove_outro.dialogue-a9653183a93881f8af569afbe95ebca7.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://0u434e3s801v"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_67whi"]
+
+[resource]
+script = ExtResource("1_67whi")
+title = "mystorylove"
+description = "La historia tratara de dos chicos enamorados"
+first_scene = "uid://c2hj3t1hnfhv1"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"
