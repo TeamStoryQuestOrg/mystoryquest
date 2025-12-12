@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cac8cy2m2qe6j"
+path="res://.godot/imported/sin_city_outro.dialogue-681b5effbf849d0ab7d8cdb4c02e1988.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/4_outro/outro_components/sin_city_outro.dialogue"
+dest_files=["res://.godot/imported/sin_city_outro.dialogue-681b5effbf849d0ab7d8cdb4c02e1988.tres"]
+
+[params]
+
+defaults=true

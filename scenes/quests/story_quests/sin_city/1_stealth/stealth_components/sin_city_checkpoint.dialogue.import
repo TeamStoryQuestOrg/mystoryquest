@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cu4hs0bwvd3s8"
+path="res://.godot/imported/sin_city_checkpoint.dialogue-17f8203a82c599525f81794e0f1364bf.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/1_stealth/stealth_components/sin_city_checkpoint.dialogue"
+dest_files=["res://.godot/imported/sin_city_checkpoint.dialogue-17f8203a82c599525f81794e0f1364bf.tres"]
+
+[params]
+
+defaults=true

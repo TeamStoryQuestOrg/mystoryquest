@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://gdshh2grfdvh"
+path="res://.godot/imported/sin_city_collected.dialogue-a76b2a09ea60e91dba5bd068f3dad9aa.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/1_stealth/stealth_components/sin_city_collected.dialogue"
+dest_files=["res://.godot/imported/sin_city_collected.dialogue-a76b2a09ea60e91dba5bd068f3dad9aa.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dflbvdfykftg0"
+path="res://.godot/imported/sin_city_intro.dialogue-c83a26c13597af74d5a34a1db954dd1f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/0_intro/intro_components/sin_city_intro.dialogue"
+dest_files=["res://.godot/imported/sin_city_intro.dialogue-c83a26c13597af74d5a34a1db954dd1f.tres"]
+
+[params]
+
+defaults=true
