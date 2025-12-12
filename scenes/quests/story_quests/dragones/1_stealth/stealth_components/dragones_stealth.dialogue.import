@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c6l8q4q1am0wk"
+path="res://.godot/imported/dragones_stealth.dialogue-3714a1e8dcdc35f19c2c124cdde82b6c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/dragones/1_stealth/stealth_components/dragones_stealth.dialogue"
+dest_files=["res://.godot/imported/dragones_stealth.dialogue-3714a1e8dcdc35f19c2c124cdde82b6c.tres"]
+
+[params]
+
+defaults=true
