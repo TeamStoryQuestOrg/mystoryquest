@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bx2yfngsfhonm"
+path="res://.godot/imported/mystorylove_intro.dialogue-0311efcfcffaf7d0800ecf79492bfb19.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/mystorylove/0_intro/intro_components/mystorylove_intro.dialogue"
+dest_files=["res://.godot/imported/mystorylove_intro.dialogue-0311efcfcffaf7d0800ecf79492bfb19.tres"]
+
+[params]
+
+defaults=true
