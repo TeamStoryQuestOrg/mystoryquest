@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://bxxahybrylabt"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_htien"]
+
+[resource]
+script = ExtResource("1_htien")
+title = "SinCity"
+description = "En este nivel pelearas con un enemigo para ganar items que te serviran mas adelante."
+first_scene = "uid://dy7cth64lpha8"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

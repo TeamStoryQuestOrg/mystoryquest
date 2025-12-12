@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bgeqesk10r8vi"
+path="res://.godot/imported/sin_city_sequence_puzzle.dialogue-a517a8cdd007f8492b64b457796bc4f7.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/3_sequence_puzzle/sin_city_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/sin_city_sequence_puzzle.dialogue-a517a8cdd007f8492b64b457796bc4f7.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://qee7o1ms5v1u"
+path="res://.godot/imported/sin_city_combat.dialogue-633920b4996a81b059f1b2a9745e51a4.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sin_city/2_combat/combat_components/sin_city_combat.dialogue"
+dest_files=["res://.godot/imported/sin_city_combat.dialogue-633920b4996a81b059f1b2a9745e51a4.tres"]
+
+[params]
+
+defaults=true
