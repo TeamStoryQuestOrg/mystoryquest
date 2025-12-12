@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://be5o086n2otp2"
+path="res://.godot/imported/astro_fiesta_checkpoint.dialogue-390f32c2c6250c3212556439467d0c78.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/1_stealth/stealth_components/astro_fiesta_checkpoint.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_checkpoint.dialogue-390f32c2c6250c3212556439467d0c78.tres"]
+
+[params]
+
+defaults=true

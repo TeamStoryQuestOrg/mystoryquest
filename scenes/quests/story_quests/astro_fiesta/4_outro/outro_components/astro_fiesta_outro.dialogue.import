@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dxe2rh5wdd1xu"
+path="res://.godot/imported/astro_fiesta_outro.dialogue-5fab2c38e383c62c9eb0d15e85b039d4.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/4_outro/outro_components/astro_fiesta_outro.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_outro.dialogue-5fab2c38e383c62c9eb0d15e85b039d4.tres"]
+
+[params]
+
+defaults=true

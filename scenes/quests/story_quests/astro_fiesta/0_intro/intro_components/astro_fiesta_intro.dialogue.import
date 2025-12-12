@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c30hmhp1tritn"
+path="res://.godot/imported/astro_fiesta_intro.dialogue-35e5b7d32146ea2461ff66e1ad7d3ac9.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/astro_fiesta/0_intro/intro_components/astro_fiesta_intro.dialogue"
+dest_files=["res://.godot/imported/astro_fiesta_intro.dialogue-35e5b7d32146ea2461ff66e1ad7d3ac9.tres"]
+
+[params]
+
+defaults=true
