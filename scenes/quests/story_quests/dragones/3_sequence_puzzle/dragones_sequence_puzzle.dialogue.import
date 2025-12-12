@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d35jmqw5nahou"
+path="res://.godot/imported/dragones_sequence_puzzle.dialogue-ef8f32974c6c700423e52cb97308ca18.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/dragones/3_sequence_puzzle/dragones_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/dragones_sequence_puzzle.dialogue-ef8f32974c6c700423e52cb97308ca18.tres"]
+
+[params]
+
+defaults=true

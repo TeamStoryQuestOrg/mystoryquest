@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://limtrlc3cjro"
+path="res://.godot/imported/dragones_outro.dialogue-b179bb994cde9e9609899e42ab215a07.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/dragones/4_outro/outro_components/dragones_outro.dialogue"
+dest_files=["res://.godot/imported/dragones_outro.dialogue-b179bb994cde9e9609899e42ab215a07.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://pwgf3u82x2l6"
+path="res://.godot/imported/dragones_checkpoint.dialogue-0d9db4401cf068033299b6866760521b.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/dragones/1_stealth/stealth_components/dragones_checkpoint.dialogue"
+dest_files=["res://.godot/imported/dragones_checkpoint.dialogue-0d9db4401cf068033299b6866760521b.tres"]
+
+[params]
+
+defaults=true

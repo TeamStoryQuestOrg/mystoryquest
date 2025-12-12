@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ws6gjs06an00"
+path="res://.godot/imported/dragones_combat.dialogue-f6f9c55e3e6115ec802a37fff6108440.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/dragones/2_combat/combat_components/dragones_combat.dialogue"
+dest_files=["res://.godot/imported/dragones_combat.dialogue-f6f9c55e3e6115ec802a37fff6108440.tres"]
+
+[params]
+
+defaults=true
