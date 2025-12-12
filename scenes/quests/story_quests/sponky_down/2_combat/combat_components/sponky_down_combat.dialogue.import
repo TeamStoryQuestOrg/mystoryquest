@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6wmw5lan35f1"
+path="res://.godot/imported/sponky_down_combat.dialogue-5dae01278a981406fa8bb97c0c15dc82.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sponky_down/2_combat/combat_components/sponky_down_combat.dialogue"
+dest_files=["res://.godot/imported/sponky_down_combat.dialogue-5dae01278a981406fa8bb97c0c15dc82.tres"]
+
+[params]
+
+defaults=true

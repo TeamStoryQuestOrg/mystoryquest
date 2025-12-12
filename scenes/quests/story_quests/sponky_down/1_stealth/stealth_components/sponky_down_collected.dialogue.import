@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d0fvj8fjcopcc"
+path="res://.godot/imported/sponky_down_collected.dialogue-1580fa22b10da70896af69308fb3d259.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/sponky_down/1_stealth/stealth_components/sponky_down_collected.dialogue"
+dest_files=["res://.godot/imported/sponky_down_collected.dialogue-1580fa22b10da70896af69308fb3d259.tres"]
+
+[params]
+
+defaults=true
