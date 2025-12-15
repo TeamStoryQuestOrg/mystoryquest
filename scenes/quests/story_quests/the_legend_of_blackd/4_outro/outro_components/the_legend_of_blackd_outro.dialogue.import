@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dk050bnefp0vr"
+path="res://.godot/imported/the_legend_of_blackd_outro.dialogue-b4b43ebe3d4acae47bb4c753db39b9be.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/4_outro/outro_components/the_legend_of_blackd_outro.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_outro.dialogue-b4b43ebe3d4acae47bb4c753db39b9be.tres"]
+
+[params]
+
+defaults=true

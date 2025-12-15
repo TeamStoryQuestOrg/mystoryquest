@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dbxhpg10ob4t2"
+path="res://.godot/imported/the_legend_of_blackd_collected.dialogue-1670f3612706133b8f27f65b92d38d7b.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/1_stealth/stealth_components/the_legend_of_blackd_collected.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_collected.dialogue-1670f3612706133b8f27f65b92d38d7b.tres"]
+
+[params]
+
+defaults=true
