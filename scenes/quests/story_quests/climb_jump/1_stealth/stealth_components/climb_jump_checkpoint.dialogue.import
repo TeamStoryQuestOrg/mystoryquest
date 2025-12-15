@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bkjuqgt1wmhmd"
+path="res://.godot/imported/climb_jump_checkpoint.dialogue-7562409c9ea731ebe1d027813abbad3f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/climb_jump/1_stealth/stealth_components/climb_jump_checkpoint.dialogue"
+dest_files=["res://.godot/imported/climb_jump_checkpoint.dialogue-7562409c9ea731ebe1d027813abbad3f.tres"]
+
+[params]
+
+defaults=true

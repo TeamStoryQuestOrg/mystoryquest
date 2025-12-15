@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d00ac1nuiknuy"
+path="res://.godot/imported/climb_jump_sequence_puzzle.dialogue-2482a34385dc5e16f24c68bb28945b30.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/climb_jump/3_sequence_puzzle/climb_jump_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/climb_jump_sequence_puzzle.dialogue-2482a34385dc5e16f24c68bb28945b30.tres"]
+
+[params]
+
+defaults=true

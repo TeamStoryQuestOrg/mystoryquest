@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://bpbysj2y0cr77"]
+
+[ext_resource type="Texture2D" uid="uid://d2dpqh2ntxoju" path="res://scenes/quests/story_quests/climb_jump/2_combat/combat_components/climb_jump_projectile.png" id="1_kskxd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ony"]
+atlas = ExtResource("1_kskxd")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6ony")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

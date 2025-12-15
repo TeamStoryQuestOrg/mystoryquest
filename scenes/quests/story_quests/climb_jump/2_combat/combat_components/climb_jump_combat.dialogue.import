@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d3rsg4fu6t1jy"
+path="res://.godot/imported/climb_jump_combat.dialogue-f6a224b694b612b1d8cbd3570ca266a4.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/climb_jump/2_combat/combat_components/climb_jump_combat.dialogue"
+dest_files=["res://.godot/imported/climb_jump_combat.dialogue-f6a224b694b612b1d8cbd3570ca266a4.tres"]
+
+[params]
+
+defaults=true
