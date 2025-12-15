@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://5k21a2qwwjha"
+path="res://.godot/imported/the_legend_of_blackd_intro.dialogue-54d8d020645dbe5aff50c42768085d28.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/0_intro/intro_components/the_legend_of_blackd_intro.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_intro.dialogue-54d8d020645dbe5aff50c42768085d28.tres"]
+
+[params]
+
+defaults=true

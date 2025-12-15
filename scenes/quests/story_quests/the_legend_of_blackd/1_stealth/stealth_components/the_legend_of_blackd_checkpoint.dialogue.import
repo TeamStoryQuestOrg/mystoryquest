@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dno12pma4qc"
+path="res://.godot/imported/the_legend_of_blackd_checkpoint.dialogue-4171e30d3e3b0b87de5c98f8093518b7.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/1_stealth/stealth_components/the_legend_of_blackd_checkpoint.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_checkpoint.dialogue-4171e30d3e3b0b87de5c98f8093518b7.tres"]
+
+[params]
+
+defaults=true

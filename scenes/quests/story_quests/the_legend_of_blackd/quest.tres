@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://b1xk61mr3vy46"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_m6mxc"]
+
+[resource]
+script = ExtResource("1_m6mxc")
+title = "the_legend_of_blackdiamond"
+description = "Tratara sobre una chica que desea saber acerca de la leyenda de blackdiamond, el mejor cazador del reino de Velmory."
+first_scene = "uid://cp4qaiikojg66"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

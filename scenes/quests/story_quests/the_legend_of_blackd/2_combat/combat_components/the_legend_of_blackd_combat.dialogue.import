@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bgaa4xn3n2lmt"
+path="res://.godot/imported/the_legend_of_blackd_combat.dialogue-fdd5b872cd2513f01819f46bce8e38ec.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/2_combat/combat_components/the_legend_of_blackd_combat.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_combat.dialogue-fdd5b872cd2513f01819f46bce8e38ec.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bv8lnyhw1w7cm"
+path="res://.godot/imported/the_legend_of_blackd_sequence_puzzle.dialogue-87c0647a4dd6cc3cbb64e58c32f43cde.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_legend_of_blackd/3_sequence_puzzle/the_legend_of_blackd_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/the_legend_of_blackd_sequence_puzzle.dialogue-87c0647a4dd6cc3cbb64e58c32f43cde.tres"]
+
+[params]
+
+defaults=true
