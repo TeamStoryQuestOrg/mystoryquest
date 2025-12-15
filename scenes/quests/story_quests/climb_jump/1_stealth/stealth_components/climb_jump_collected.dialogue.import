@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://rq182gdgtgio"
+path="res://.godot/imported/climb_jump_collected.dialogue-59da1e9e932ee39667b485f275fc3786.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/climb_jump/1_stealth/stealth_components/climb_jump_collected.dialogue"
+dest_files=["res://.godot/imported/climb_jump_collected.dialogue-59da1e9e932ee39667b485f275fc3786.tres"]
+
+[params]
+
+defaults=true

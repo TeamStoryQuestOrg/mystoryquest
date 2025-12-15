@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d0t63vytbctw"
+path="res://.godot/imported/climb_jump_intro.dialogue-277e5a99b83c7e6e624845888b9adc73.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/climb_jump/0_intro/intro_components/climb_jump_intro.dialogue"
+dest_files=["res://.godot/imported/climb_jump_intro.dialogue-277e5a99b83c7e6e624845888b9adc73.tres"]
+
+[params]
+
+defaults=true
