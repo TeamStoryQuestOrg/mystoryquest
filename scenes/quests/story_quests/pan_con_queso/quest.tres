@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://iqe3gq2p5tbb"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_61e6y"]
+
+[resource]
+script = ExtResource("1_61e6y")
+title = "Pan_con_queso"
+description = "Tratara sobre un chico que come pan con queso para llegar al final "
+first_scene = "uid://dpbppojrianch"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

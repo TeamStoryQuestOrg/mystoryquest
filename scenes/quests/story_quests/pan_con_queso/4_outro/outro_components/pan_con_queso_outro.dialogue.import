@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bnc7f4xhwql8t"
+path="res://.godot/imported/pan_con_queso_outro.dialogue-e372bef224747fd0fe46889b23cb6e81.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/pan_con_queso/4_outro/outro_components/pan_con_queso_outro.dialogue"
+dest_files=["res://.godot/imported/pan_con_queso_outro.dialogue-e372bef224747fd0fe46889b23cb6e81.tres"]
+
+[params]
+
+defaults=true
