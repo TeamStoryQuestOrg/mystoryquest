@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://y86erw7rf6fn"
+path="res://.godot/imported/pan_con_queso_combat.dialogue-d362265356dce322ce8935876577438c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/pan_con_queso/2_combat/combat_components/pan_con_queso_combat.dialogue"
+dest_files=["res://.godot/imported/pan_con_queso_combat.dialogue-d362265356dce322ce8935876577438c.tres"]
+
+[params]
+
+defaults=true

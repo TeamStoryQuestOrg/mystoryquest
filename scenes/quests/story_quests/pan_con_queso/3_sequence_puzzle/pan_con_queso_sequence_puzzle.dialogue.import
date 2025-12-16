@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bk4hnsfttilts"
+path="res://.godot/imported/pan_con_queso_sequence_puzzle.dialogue-6a8bba2ee33ec5d0d514adcb46d22ebf.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/pan_con_queso/3_sequence_puzzle/pan_con_queso_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/pan_con_queso_sequence_puzzle.dialogue-6a8bba2ee33ec5d0d514adcb46d22ebf.tres"]
+
+[params]
+
+defaults=true

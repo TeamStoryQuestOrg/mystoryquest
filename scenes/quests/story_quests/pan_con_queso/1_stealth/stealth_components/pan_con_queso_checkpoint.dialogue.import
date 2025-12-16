@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cqav08jmyma3s"
+path="res://.godot/imported/pan_con_queso_checkpoint.dialogue-9c92946bb4f2c868e24b7bf296916e45.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/pan_con_queso/1_stealth/stealth_components/pan_con_queso_checkpoint.dialogue"
+dest_files=["res://.godot/imported/pan_con_queso_checkpoint.dialogue-9c92946bb4f2c868e24b7bf296916e45.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://co7ag2a4uj0bu"
+path="res://.godot/imported/pan_con_queso_collected.dialogue-396b808decd8663bbfe72a11057b3f0f.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/pan_con_queso/1_stealth/stealth_components/pan_con_queso_collected.dialogue"
+dest_files=["res://.godot/imported/pan_con_queso_collected.dialogue-396b808decd8663bbfe72a11057b3f0f.tres"]
+
+[params]
+
+defaults=true
